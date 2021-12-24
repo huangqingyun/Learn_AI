@@ -1,8 +1,3 @@
-#!/usr/bin/env python
-# -*- coding: utf-8 -*-
-# @Time    : 18-5-16 下午2:21
-# @File    : simple_regression.py
-
 from __future__ import print_function
 
 from itertools import count

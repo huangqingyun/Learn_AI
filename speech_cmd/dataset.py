@@ -60,4 +60,3 @@ if __name__=='__main__':
         print(i_batch)#打印batch编号
         print(images.size())#打印样本
         print(labels)#打印编号
-
